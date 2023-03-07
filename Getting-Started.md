@@ -2,7 +2,7 @@ Welcome to the `flow.scss` documentation!
 
 If you're new to `flow.scss`, this is a great place to start.
 
-### System Requirements
+## System Requirements
 - [Node.js v18.14.2](https://nodejs.org/en/) or newer
 - [SASS v1.58.0](https://www.npmjs.com/package/sass) or newer
 
