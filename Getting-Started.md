@@ -28,4 +28,9 @@ At some point I may make an effort to keep `CSS` alternative packages of `flow.s
 You can install `flow.scss` through `npm` using `npm i https://github.com/NotTimTam/flow.scss.git`
 
 ## Configure `flow.scss` in Your Projects
-*under construction, more coming soon*
+
+### React.js + Next.js
+```jsx
+import "flow.scss"; // Globally in your App.jsx file.
+import styles from "flow.scss"; // As an SCSS module in a specific component.
+```
