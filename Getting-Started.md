@@ -32,11 +32,15 @@ You can install `flow.scss` through `npm` using `npm i https://github.com/NotTim
 ### React.js + Next.js
 ```jsx
 import "flow.scss"; // Globally in your App.jsx file.
-import styles from "flow.scss"; // As an SCSS module in a specific component.
 
 /* ............ */
 
 <YourElement className="flex row gap"/>
+
+/* ............ */
+import styles from "flow.scss"; // As an SCSS module in a specific component.
+
+<YourElement className={styles["flex-row"]}/>
 ```
 
 ### `react-native`
