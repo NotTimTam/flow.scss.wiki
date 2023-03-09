@@ -2,6 +2,22 @@ Welcome to the `flow.scss` documentation!
 
 If you're new to `flow.scss`, this is a great place to start.
 
+## Environment Support
+`flow.scss` will work anywhere that `SASS`/`SCSS` does, and if you compile it to CSS, will work in even more places. I have personally tested it in these environments:
+
+| Emoji  | Meaning |
+| - | ------------- |
+| ✅ | Works with no issues.  |
+| ⚠️ | Works with some reconfiguring/extra steps.  |
+| ⛔️ | Does not work. |
+
+| Environment  | Support | Reason |
+| ------------- | ------------- | ------------------------------------- |
+| React.js  | ✅  | Make sure you install `sass` from `NPM` |
+| react-native with Expo  | ✅  | Requires `react-native-sass-transformer` from `NPM` and is limited to React `style={}` attributes. |
+| Next.js  | ✅  | Make sure you install `sass` from `NPM` |
+| Vanilla HTML  | ⚠️ | Requires that you compile the library's `SCSS` into `CSS` |
+
 ## System Requirements
 - [Node.js v18.14.2](https://nodejs.org/en/) or newer
 - [SASS v1.58.0](https://www.npmjs.com/package/sass) or newer
