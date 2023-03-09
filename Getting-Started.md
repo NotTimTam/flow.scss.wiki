@@ -29,7 +29,7 @@ You can install `flow.scss` through `npm` using `npm i https://github.com/NotTim
 
 ## Configure `flow.scss` in Your Projects
 
-### React.js + Next.js
+### React.js / Next.js
 ```jsx
 import "flow.scss"; // Globally in your App.jsx file.
 
