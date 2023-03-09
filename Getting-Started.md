@@ -18,7 +18,7 @@ If you're new to `flow.scss`, this is a great place to start.
 | Next.js  | ✅  | Make sure you install `sass` from `NPM` |
 | Vanilla HTML  | ⚠️ | Requires that you compile the library's `SCSS` into `CSS` |
 
-At some point I may make an effort to keep CSS alternative packages of `flow.scss`, but the purpose of this library is to be integratable with other SCSS code.
+At some point I may make an effort to keep `CSS` alternative packages of `flow.scss`, but the purpose of this library is to be integratable with other `SCSS` code.
 
 ## System Requirements
 - [Node.js v18.14.2](https://nodejs.org/en/) or newer
