@@ -33,4 +33,17 @@ You can install `flow.scss` through `npm` using `npm i https://github.com/NotTim
 ```jsx
 import "flow.scss"; // Globally in your App.jsx file.
 import styles from "flow.scss"; // As an SCSS module in a specific component.
+
+/* ............ */
+
+<YourElement className="flex row gap"/>
+```
+
+### `react-native`
+```jsx
+import styles from "flow.scss";
+
+/* ............ */
+
+<YourElement style={[flow["flex-column"], flow["justify-content-between"], {gap: 8}]}/>
 ```
