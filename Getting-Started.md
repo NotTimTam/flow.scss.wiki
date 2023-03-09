@@ -14,7 +14,7 @@ If you're new to `flow.scss`, this is a great place to start.
 | Environment  | Support | Reason |
 | ------------- | ------------- | ------------------------------------- |
 | React.js  | ✅  | Make sure you install `sass` from `NPM` |
-| `react-native` with Expo  | ⚠️ | Requires `react-native-sass-transformer` from `NPM` and is limited to React `style={}` attributes. Any functionality that `react-native` does not provide in `style={}` will not be accessible from `flow.scss` either. (ei. transitions) |
+| `react-native` with Expo  | ⚠️ | Requires `react-native-sass-transformer` from `NPM` and is limited to React `style={}` attributes. Any functionality that `react-native` does not provide in `style={}` will not be accessible from `flow.scss` either. (ie. transitions) |
 | Next.js  | ✅  | Make sure you install `sass` from `NPM` |
 | Vanilla HTML  | ⚠️ | Requires that you compile the library's `SCSS` into `CSS` |
 
