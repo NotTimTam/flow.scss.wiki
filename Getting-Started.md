@@ -14,7 +14,7 @@ If you're new to `flow.scss`, this is a great place to start.
 | Environment  | Support | Reason |
 | ------------- | ------------- | ------------------------------------- |
 | React.js  | ✅  | Make sure you install `sass` from `NPM` |
-| react-native with Expo  | ✅  | Requires `react-native-sass-transformer` from `NPM` and is limited to React `style={}` attributes. |
+| `react-native` with Expo  | ⚠️ | Requires `react-native-sass-transformer` from `NPM` and is limited to React `style={}` attributes. Any functionality that `react-native` does not provide in `style={}` will not be accessible from `flow.scss` either. (ei. transitions) |
 | Next.js  | ✅  | Make sure you install `sass` from `NPM` |
 | Vanilla HTML  | ⚠️ | Requires that you compile the library's `SCSS` into `CSS` |
 
@@ -33,11 +33,10 @@ You can install `flow.scss` through `npm` using `npm i https://github.com/NotTim
 ```jsx
 import "flow.scss"; // Globally in your App.jsx file.
 
-/* ............ */
-
 <YourElement className="flex row gap"/>
 
 /* ............ */
+
 import styles from "flow.scss"; // As an SCSS module in a specific component.
 
 <YourElement className={styles["flex-row"]}/>
@@ -50,4 +49,14 @@ import styles from "flow.scss";
 /* ............ */
 
 <YourElement style={[flow["flex-column"], flow["justify-content-between"], {gap: 8}]}/>
+```
+
+### `SCSS`
+```scss
+@use "flow.scss" as *;
+
+div.box {
+    @include transition($transition-property-all, 0.15s, ease)
+}
+
 ```
