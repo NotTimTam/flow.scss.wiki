@@ -23,23 +23,8 @@ Here are those classes:
 | `padding-right`  | Applies `1rem` of padding to the **right** of an element.   | `padding-r`                              |
 | `padding-bottom` | Applies `1rem` of padding to the **bottom** of an element.  | `padding-b`, `padding-down`, `padding-d` |
 | `padding-left`   | Applies `1rem` of padding to the **left** of an element.    | `padding-l`                              |
-
-
-
-
-// Gap
-.gap {
-	gap: $gap;
-}
-.gap-05 {
-	gap: calc($gap / 2);
-}
-.gap-025 {
-	gap: calc($gap / 4);
-}
-.gap-2 {
-	gap: calc($gap * 2);
-}
-.gap-4 {
-	gap: calc($gap * 4);
-}
+| `gap`            | Applies `0.5rem` of gap to an element.                      | NA                                       |
+| `gap-05`         | Applies `0.25rem` of gap to an element.                     | NA                                       |
+| `gap-025`        | Applies `0.125rem` of gap to an element.                    | NA                                       |
+| `gap-2`          | Applies `1rem` of gap to an element.                        | NA                                       |
+| `gap-4`          | Applies `2rem` of gap to an element.                        | NA                                       |
