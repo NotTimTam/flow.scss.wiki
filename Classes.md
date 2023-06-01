@@ -53,15 +53,12 @@ Individual `flex-box` children can align themselves differently from their sibli
 | `align-self-stretch`  | Stretches an element to fill its parent `flex-box`'s alignment axis. |
 | `align-self-baseline` | Aligns an element to the baseline of its parent `flex-box`.          |
 
+### Container space assignment
 
-// Spacial awareness.
-.grow {
-	flex-grow: 2;
-}
-.shrink {
-	flex-shrink: 2;
-}
-
+| Class    | Effect                                                                               |
+| -------- | ------------------------------------------------------------------------------------ |
+| `grow`   | Causes an element to fill the remaining whitespace in its parent `flex-box`.         |
+| `shrink` | Causes an element to take up as little space as it can within its parent `flex-box`. |
 
 # Elements
 
