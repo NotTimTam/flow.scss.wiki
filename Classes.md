@@ -41,23 +41,18 @@ Here are those classes:
 | `nowrap`       | Stops `flex-box` content from wrapping within its parent.                   | NA                |
 | `wrap-reverse` | Wraps `flex-box` content in the opposite direction within its parent.       | NA                |
 
+### Individual content alignment
 
-// Self alignement.
-.align-self-start {
-	align-self: flex-start;
-}
-.align-self-end {
-	align-self: flex-end;
-}
-.align-self-center {
-	align-self: center;
-}
-.align-self-stretch {
-	align-self: stretch;
-}
-.align-self-baseline {
-	align-self: baseline;
-}
+Individual `flex-box` children can align themselves differently from their siblings.
+
+| Class                 | Effect                                                               | Alternative class |
+| --------------------- | -------------------------------------------------------------------- | ----------------- |
+| `align-self-start`    | Aligns an element to the start of its parent `flex-box`.             | NA                |
+| `align-self-end`      | Aligns an element to the end of its parent `flex-box`.               | NA                |
+| `align-self-center`   | Aligns an element to the center of its parent `flex-box`.            | NA                |
+| `align-self-stretch`  | Stretches an element to fill its parent `flex-box`'s alignment axis. | NA                |
+| `align-self-baseline` | Aligns an element to the baseline of its parent `flex-box`.          | NA                |
+
 
 // Spacial awareness.
 .grow {
