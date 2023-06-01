@@ -85,3 +85,273 @@ Individual `flex-box` children can align themselves differently from their sibli
 | `gap-025`        | Applies `0.125rem` of gap to an element.                    | NA                                       |
 | `gap-2`          | Applies `1rem` of gap to an element.                        | NA                                       |
 | `gap-4`          | Applies `2rem` of gap to an element.                        | NA                                       |
+
+# Media
+
+$mobile-s: 320px;
+$mobile-m: 375px;
+$mobile-l: 425px;
+$mobile: 425px;
+$tablet: 768px;
+$laptop: 1024px;
+$laptop-l: 1440px;
+$desktop: 2560px;
+$ultra-4k: 3840px;
+// Fill Parent
+.fill-width,
+.fill-w,
+.f-w,
+.fw {
+	width: 100%;
+}
+.fill-height,
+.fill-h,
+.f-h,
+.fh {
+	height: 100%;
+}
+
+// Fill Viewport
+.fill-vp-width,
+.fill-vp-w,
+.fill-vw,
+.f-vp-w,
+.fvpw,
+.fvw {
+	width: 100vw;
+}
+.fill-vp-height,
+.fill-vp-h,
+.fill-vh,
+.f-vp-h,
+.fvph,
+.fvh {
+	height: 100vh;
+}
+
+// Maximum Widths
+.max-width-mobile-s,
+.max-mobile-s {
+	max-width: $mobile-s;
+}
+.max-width-mobile-m,
+.max-mobile-m {
+	max-width: $mobile-m;
+}
+.max-width-mobile-l,
+.max-mobile-l {
+	max-width: $mobile-l;
+}
+.max-width-mobile,
+.max-mobile {
+	max-width: $mobile;
+}
+.max-width-tablet,
+.max-tablet {
+	max-width: $tablet;
+}
+.max-width-laptop,
+.max-laptop {
+	max-width: $laptop;
+}
+.max-width-laptop-l,
+.max-laptop-l {
+	max-width: $laptop-l;
+}
+.max-width-desktop,
+.max-desktop {
+	max-width: $desktop;
+}
+.max-width-ultra-4k,
+.max-ultra-4k {
+	max-width: $ultra-4k;
+}
+
+// Minimum Widths
+.min-width-mobile-s,
+.min-mobile-s {
+	min-width: $mobile-s;
+}
+.min-width-mobile-m,
+.min-mobile-m {
+	min-width: $mobile-m;
+}
+.min-width-mobile-l,
+.min-mobile-l {
+	min-width: $mobile-l;
+}
+.min-width-mobile,
+.min-mobile {
+	min-width: $mobile;
+}
+.min-width-tablet,
+.min-tablet {
+	min-width: $tablet;
+}
+.min-width-laptop,
+.min-laptop {
+	min-width: $laptop;
+}
+.min-width-laptop-l,
+.min-laptop-l {
+	min-width: $laptop-l;
+}
+.min-width-desktop,
+.min-desktop {
+	min-width: $desktop;
+}
+.min-width-ultra-4k,
+.min-ultra-4k {
+	min-width: $ultra-4k;
+}
+
+// Default Widths
+.width-mobile-s,
+.mobile-s {
+	width: $mobile-s;
+}
+.width-mobile-m,
+.mobile-m {
+	width: $mobile-m;
+}
+.width-mobile-l,
+.mobile-l {
+	width: $mobile-l;
+}
+.width-mobile,
+.mobile {
+	width: $mobile;
+}
+.width-tablet,
+.tablet {
+	width: $tablet;
+}
+.width-laptop,
+.laptop {
+	width: $laptop;
+}
+.width-laptop-l,
+.laptop-l {
+	width: $laptop-l;
+}
+.width-desktop,
+.desktop {
+	width: $desktop;
+}
+.width-ultra-4k,
+.ultra-4k {
+	width: $ultra-4k;
+}
+
+# Transitions and animations
+
+
+// Transition structure.
+.transition,
+.t {
+	@include transition; // Initial generic transition function.
+
+	// Speed/duration changes.
+	.slow,
+	.s {
+		transition-duration: $transition-speed-slow; // 0.3s
+	}
+	.fast,
+	.f {
+		transition-duration: $transition-speed-fast; // 0.1s
+	}
+
+	// Transitions with different properties.
+	.transition-property-all,
+	.transition-all,
+	.all {
+		transition-property: $transition-property-all; // Transition applies to every attribute.
+	}
+
+	.transition-property-rect,
+	.transition-rect,
+	.rect {
+		transition-property: $transition-property-rect; // Transition applies to top, right, bottom, left, max-width, max-height, min-width, min-height, width, and height values.
+	}
+
+	.transition-property-transform,
+	.transition-transform,
+	.transform {
+		transition-property: $transition-property-transform; // Transition applies to transform and z-index.
+	}
+
+	.transition-property-box,
+	.transition-box,
+	.box {
+		transition-property: $transition-property-box; // Transition applies to margin, padding, gap, and border.
+	}
+
+	.transition-property-colors,
+	.transition-colors,
+	.colors {
+		transition-property: $transition-property-colors; // Transition applies to background and color.
+	}
+
+	// Transition timing functions.
+	.ease,
+	.e {
+		transition-timing-function: ease;
+	}
+
+	.ease-in,
+	.e-i,
+	.ei {
+		transition-timing-function: ease-in;
+	}
+
+	.ease-out,
+	.e-o,
+	.eo {
+		transition-timing-function: ease-out;
+	}
+
+	.ease-in-out,
+	.e-i-o,
+	.eio {
+		transition-timing-function: ease-in-out;
+	}
+
+	.linear,
+	.l {
+		transition-timing-function: linear;
+	}
+
+	.step-start,
+	.s-s,
+	.ss {
+		transition-timing-function: step-start;
+	}
+
+	.step-end,
+	.s-e,
+	.se {
+		transition-timing-function: step-end;
+	}
+
+	.jump-start,
+	.start,
+	.j-s,
+	.js {
+		transition-timing-function: jump-start;
+	}
+
+	.jump-end,
+	.end,
+	.j-e,
+	.je {
+		transition-timing-function: jump-end;
+	}
+
+	.jump-none,
+	.none,
+	.j-n,
+	.jn {
+		transition-timing-function: jump-none;
+	}
+}
+
