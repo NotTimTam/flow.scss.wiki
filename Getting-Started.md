@@ -54,6 +54,7 @@ import styles from "flow.scss";
 ```
 
 ### SCSS
+
 ```scss
 @use "flow.scss" as *;
 
@@ -62,3 +63,28 @@ div.box {
 }
 
 ```
+
+## Kick-start your styling configuration
+
+After importing `flow.scss` in your project, you might consider taking advantage of some more of its features.
+
+
+### Reset
+
+`flow.scss` has a reset file you can import:
+
+```js
+import "flow.scss/reset.scss"
+```
+
+This file will configure your project's CSS so it is best prepared for your content. This includes normalizing fonts and font sizes, getting rid of unnecessary padding and margin, removing browser button and input styling, and more!
+
+### Boilerplate
+
+`flow.scss` also has a very basic boilerplate file to get you started.
+
+```js
+import "flow.scss/boilerplate.scss
+```
+
+This file has dark/light mode theming that matches the user's system, and some basic styling for text, buttons and more!
