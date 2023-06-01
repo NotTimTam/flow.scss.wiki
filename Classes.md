@@ -102,46 +102,18 @@ Individual `flex-box` children can align themselves differently from their sibli
 | `max-width-laptop-l` | Sets an element's max width to `1440px`. | `max-laptop-l` |
 | `max-width-desktop` | Sets an element's max width to `2560px`. | `max-desktop` |
 | `max-width-ultra-4k` | Sets an element's max width to `3840px`. | `max-ultra-4k` |
+| `min-width-mobile-s` | Sets an element's minimum width to `320px`. | `min-mobile-s` |
+| `min-width-mobile-m` | Sets an element's minimum width to `375px`. | `min-mobile-m` |
+| `min-width-mobile-l` | Sets an element's minimum width to `425px`. | `min-mobile-l`, `min-width-mobile`, `min-mobile` |
+| `min-width-tablet` | Sets an element's minimum width to `768px`. | `min-tablet` |
+| `min-width-laptop` | Sets an element's minimum width to `1024px`. | `min-laptop` |
+| `min-width-laptop-l` | Sets an element's minimum width to `1440px`. | `min-laptop-l` |
+| `min-width-desktop` | Sets an element's minimum width to `2560px`. | `min-desktop` |
+| `min-width-ultra-4k` | Sets an element's minimum width to `3840px`. | `min-ultra-4k` |
 
 
 ```scss
-// Minimum Widths
-.min-width-mobile-s,
-.min-mobile-s {
-	min-width: $mobile-s;
-}
-.min-width-mobile-m,
-.min-mobile-m {
-	min-width: $mobile-m;
-}
-.min-width-mobile-l,
-.min-mobile-l {
-	min-width: $mobile-l;
-}
-.min-width-mobile,
-.min-mobile {
-	min-width: $mobile;
-}
-.min-width-tablet,
-.min-tablet {
-	min-width: $tablet;
-}
-.min-width-laptop,
-.min-laptop {
-	min-width: $laptop;
-}
-.min-width-laptop-l,
-.min-laptop-l {
-	min-width: $laptop-l;
-}
-.min-width-desktop,
-.min-desktop {
-	min-width: $desktop;
-}
-.min-width-ultra-4k,
-.min-ultra-4k {
-	min-width: $ultra-4k;
-}
+
 
 // Default Widths
 .width-mobile-s,
