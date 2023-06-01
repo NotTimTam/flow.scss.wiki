@@ -128,35 +128,18 @@ Individual `flex-box` children can align themselves differently from their sibli
 
 # Transitions and animations
 
+| Class            | Effect                                                      | Alternative class                        |
+| ---------------- | ----------------------------------------------------------- | ---------------------------------------- |
+| `transition`         | Applies a bog-standard (`0.15s`) transition property to an element.      | `t` |
+| `slow`         | Slows down (`0.3s`) the transition property of an element.      | `s` |
+| `fast`         | Speeds up (`0.1s`) the transition property of an element.      | `f` |
+| `transition-property-all`         | Applies the element's transition settings to all of its properties.      | `transition-all`, `all` |
+| `transition-property-rect`         | Applies the element's transition settings to only its to `top`, `right`, `bottom`, `left`, `max-width`, `max-height`, `min-width`, `min-height`, `width`, and `height` values.     | `transition-rect`, `rect` |
+| `transition-property-transform`         | Applies the element's transition settings to only its `transform` and `z-index` values.      | `transition-transform`, `transform` |
+
 ```scss
 
-// Transition structure.
-.transition,
-.t {
-	@include transition; // Initial generic transition function.
 
-	// Speed/duration changes.
-	.slow,
-	.s {
-		transition-duration: $transition-speed-slow; // 0.3s
-	}
-	.fast,
-	.f {
-		transition-duration: $transition-speed-fast; // 0.1s
-	}
-
-	// Transitions with different properties.
-	.transition-property-all,
-	.transition-all,
-	.all {
-		transition-property: $transition-property-all; // Transition applies to every attribute.
-	}
-
-	.transition-property-rect,
-	.transition-rect,
-	.rect {
-		transition-property: $transition-property-rect; // Transition applies to top, right, bottom, left, max-width, max-height, min-width, min-height, width, and height values.
-	}
 
 	.transition-property-transform,
 	.transition-transform,
