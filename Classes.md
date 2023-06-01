@@ -128,37 +128,33 @@ Individual `flex-box` children can align themselves differently from their sibli
 
 # Transitions and animations
 
+## Transitions
+
+| Class            | Effect                                                              | Alternative class |
+| ---------------- | ------------------------------------------------------------------- | ----------------- |
+| `transition`     | Applies a bog-standard (`0.15s`) transition property to an element. | `t`               |
+| `slow`           | Slows down (`0.3s`) the transition property of an element.          | `s`               |
+| `fast`           | Speeds up (`0.1s`) the transition property of an element.           | `f`               |
+
+### Transition properties
+
 | Class            | Effect                                                      | Alternative class                        |
 | ---------------- | ----------------------------------------------------------- | ---------------------------------------- |
-| `transition`         | Applies a bog-standard (`0.15s`) transition property to an element.      | `t` |
-| `slow`         | Slows down (`0.3s`) the transition property of an element.      | `s` |
-| `fast`         | Speeds up (`0.1s`) the transition property of an element.      | `f` |
 | `transition-property-all`         | Applies the element's transition settings to all of its properties.      | `transition-all`, `all` |
-| `transition-property-rect`         | Applies the element's transition settings to only its to `top`, `right`, `bottom`, `left`, `max-width`, `max-height`, `min-width`, `min-height`, `width`, and `height` values.     | `transition-rect`, `rect` |
-| `transition-property-transform`         | Applies the element's transition settings to only its `transform` and `z-index` values.      | `transition-transform`, `transform` |
+| `transition-property-rect`         | Applies the element's transition settings to only its to `top`, `right`, `bottom`, `left`, `max-width`, `max-height`, `min-width`, `min-height`, `width`, and `height` properties.     | `transition-rect`, `rect` |
+| `transition-property-transform`         | Applies the element's transition settings to only its `transform` and `z-index` properties.      | `transition-transform`, `transform` |
+| `transition-property-box`         | Applies the element's transition settings to only its `margin`, `padding`, `gap`, and `border` properties.    | `transition-box`, `box` |
+| `transition-property-colors`         | Applies the element's transition settings to only its `background` and `color` properties.      | `transition-colors`, `colors` |
+
+### Transition timing functions
+
+| Class            | Effect                                                      | Alternative class                        |
+| ---------------- | ----------------------------------------------------------- | ---------------------------------------- |
+| `transition-property-all`         | Applies the element's transition settings to all of its properties.      | `transition-all`, `all` |
+
 
 ```scss
-
-
-
-	.transition-property-transform,
-	.transition-transform,
-	.transform {
-		transition-property: $transition-property-transform; // Transition applies to transform and z-index.
-	}
-
-	.transition-property-box,
-	.transition-box,
-	.box {
-		transition-property: $transition-property-box; // Transition applies to margin, padding, gap, and border.
-	}
-
-	.transition-property-colors,
-	.transition-colors,
-	.colors {
-		transition-property: $transition-property-colors; // Transition applies to background and color.
-	}
-
+	
 	// Transition timing functions.
 	.ease,
 	.e {
