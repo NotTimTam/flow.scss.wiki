@@ -88,6 +88,7 @@ Individual `flex-box` children can align themselves differently from their sibli
 
 # Media
 
+```scss
 $mobile-s: 320px;
 $mobile-m: 375px;
 $mobile-l: 425px;
@@ -242,9 +243,11 @@ $ultra-4k: 3840px;
 .ultra-4k {
 	width: $ultra-4k;
 }
+```
 
 # Transitions and animations
 
+```scss
 
 // Transition structure.
 .transition,
@@ -354,4 +357,4 @@ $ultra-4k: 3840px;
 		transition-timing-function: jump-none;
 	}
 }
-
+```
