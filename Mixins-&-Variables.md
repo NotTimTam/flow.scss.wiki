@@ -4,7 +4,8 @@ While the primary way of using `flow.scss` is importing it into your content env
 ```scss
 /*
 Box
-flow.scss's box sizing system isn't strict. If you feel your box needs more padding, using the $margin value for your padding is always an option!
+flow.scss's box sizing system isn't strict. If you feel your box needs more padding, using the $margin
+value for your padding is always an option!
 */
 
 $margin: 1.5rem;
