@@ -126,9 +126,7 @@ Individual `flex-box` children can align themselves differently from their sibli
 | `width-desktop`      | Sets an element's width to `2560px`.         | `desktop`                                        |
 | `width-ultra-4k`     | Sets an element's width to `3840px`.         | `ultra-4k`                                       |
 
-# Transitions and animations
-
-## Transitions
+# Transitions
 
 | Class            | Effect                                                              | Alternative class |
 | ---------------- | ------------------------------------------------------------------- | ----------------- |
@@ -136,7 +134,7 @@ Individual `flex-box` children can align themselves differently from their sibli
 | `slow`           | Slows down (`0.3s`) the transition property of an element.          | `s`               |
 | `fast`           | Speeds up (`0.1s`) the transition property of an element.           | `f`               |
 
-### Transition properties
+## Transition properties
 
 | Class            | Effect                                                      | Alternative class                        |
 | ---------------- | ----------------------------------------------------------- | ---------------------------------------- |
@@ -146,7 +144,7 @@ Individual `flex-box` children can align themselves differently from their sibli
 | `transition-property-box`         | Applies the element's transition settings to only its `margin`, `padding`, `gap`, and `border` properties.    | `transition-box`, `box` |
 | `transition-property-colors`         | Applies the element's transition settings to only its `background` and `color` properties.      | `transition-colors`, `colors` |
 
-### Transition timing functions
+## Transition timing functions
 
 | Class            | Effect                                                      | Alternative class                        |
 | ---------------- | ----------------------------------------------------------- | ---------------------------------------- |
