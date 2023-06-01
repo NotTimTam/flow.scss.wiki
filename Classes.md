@@ -5,8 +5,15 @@ Here are those classes:
 (note, most classes have shorthand/alternative names that can be utilized)
 
 # Layouts
+| class            | effect                                                      | alternative                              |
+| ---------------- | ----------------------------------------------------------- | ---------------------------------------- |
+| `flex`           | Turns an element into a flex-box.                           | NA                                       |
+| `flex-column`    | Changes the flex direction to `column`.                     | `flex column`, `column`                  |
+| `flex-row`.      | Changes the flex direction to `row`.                        | `flex row`, `row`                        |
 
 # Elements
+
+## Margin, padding, and gap
 | class            | effect                                                      | alternative                              |
 | ---------------- | ----------------------------------------------------------- | ---------------------------------------- |
 | `margin`         | Applies `1.5rem` of margin to an element.                   | NA                                       |
