@@ -7,64 +7,25 @@ Here are those classes:
 # Layouts
 
 # Elements
-| class        | effect                                                   | alternative                         |
-| ------------ | -------------------------------------------------------- | ----------------------------------- |
-| `margin`     | Applies `1.5rem` of margin to an element.                | NA                                  |
-| `margin-05`  | Applies `0.75rem` of margin to an element.               | NA                                  |
-| `margin-025` | Applies `0.375rem` of margin to an element.              | NA                                  |
-| `margin-top` | Applies `1.5rem` of margin to the **top** of an element. | `margin-t`, `margin-up`, `margin-u` |
+| class            | effect                                                      | alternative                              |
+| ---------------- | ----------------------------------------------------------- | ---------------------------------------- |
+| `margin`         | Applies `1.5rem` of margin to an element.                   | NA                                       |
+| `margin-05`      | Applies `0.75rem` of margin to an element.                  | NA                                       |
+| `margin-025`     | Applies `0.375rem` of margin to an element.                 | NA                                       |
+| `margin-top`     | Applies `1.5rem` of margin to the **top** of an element.    | `margin-t`, `margin-up`, `margin-u`      |
+| `margin-right`   | Applies `1.5rem` of margin to the **right** of an element.  | `margin-r`                               |
+| `margin-bottom`  | Applies `1.5rem` of margin to the **bottom** of an element. | `margin-b`, `margin-down`, `margin-d`    |
+| `margin-left`    | Applies `1.5rem` of margin to the **left** of an element.   | `margin-l`                               |
+| `padding`        | Applies `1rem` of padding to an element.                    | NA                                       |
+| `padding-05`     | Applies `0.5rem` of padding to an element.                  | NA                                       |
+| `padding-025`    | Applies `0.25rem` of padding to an element.                 | NA                                       |
+| `padding-top`    | Applies `1rem` of padding to the **top** of an element.     | `padding-t`, `padding-up`, `padding-u`.  |
+| `padding-right`  | Applies `1rem` of padding to the **right** of an element.   | `padding-r`                              |
+| `padding-bottom` | Applies `1rem` of padding to the **bottom** of an element.  | `padding-b`, `padding-down`, `padding-d` |
+| `padding-left`   | Applies `1rem` of padding to the **left** of an element.    | `padding-l`                              |
 
-.margin-top,
-.margin-t,
-.margin-up,
-.margin-u {
-	margin-top: $margin;
-}
-.margin-right,
-.margin-r {
-	margin-right: $margin;
-}
-.margin-bottom,
-.margin-b,
-.margin-down,
-.margin-d {
-	margin-bottom: $margin;
-}
-.margin-left,
-.margin-l {
-	margin-left: $margin;
-}
 
-// Padding
-.padding {
-	padding: $padding;
-}
-.padding-05 {
-	padding: calc($padding / 2);
-}
-.padding-025 {
-	padding: calc($padding / 4);
-}
-.padding-top,
-.padding-t,
-.padding-up,
-.padding-u {
-	padding-top: $padding;
-}
-.padding-right,
-.padding-r {
-	padding-right: $padding;
-}
-.padding-bottom,
-.padding-b,
-.padding-down,
-.padding-d {
-	padding-bottom: $padding;
-}
-.padding-left,
-.padding-l {
-	padding-left: $padding;
-}
+
 
 // Gap
 .gap {
