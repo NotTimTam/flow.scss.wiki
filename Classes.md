@@ -17,69 +17,30 @@ Here are those classes:
 
 ### Content justification and alignment
 
-| Class                      | Effect                                                           | Alternative class             |
-| -------------------------- | ---------------------------------------------------------------- | ----------------------------- |
-| `justify-content-start`    | Justifies `flex-box` content to the start of the box.            | `justify-start`               |
-| `justify-content-end`      | Justifies `flex-box` content to the end of the box.              | `justify-end`                 |
-| `justify-content-center`   | Justifies `flex-box` content to the center of the box.           | `justify-center`              |
-| `justify-content-baseline` | Justifies `flex-box` content to the baseline of the box.         | `justify-baseline`            |
-| `justify-content-between`  | Spaces `flex-box` content to leave maximum whitespace.           | `justify-between`             |
-| `justify-content-around`   | Spaces `flex-box` content evenly with a half-space between them. | `justify-around`              |
+| Class                      | Effect                                                           | Alternative class  |
+| -------------------------- | ---------------------------------------------------------------- | ------------------ |
+| `justify-content-start`    | Justifies `flex-box` content to the start of the box.            | `justify-start`    |
+| `justify-content-end`      | Justifies `flex-box` content to the end of the box.              | `justify-end`      |
+| `justify-content-center`   | Justifies `flex-box` content to the center of the box.           | `justify-center`   |
+| `justify-content-baseline` | Justifies `flex-box` content to the baseline of the box.         | `justify-baseline` |
+| `justify-content-between`  | Spaces `flex-box` content to leave maximum whitespace.           | `justify-between`  |
+| `justify-content-around`   | Spaces `flex-box` content evenly with a half-space between them. | `justify-around`   |
+| `justify-content-evenly`   | Spaces `flex-box` content evenly.                                | `justify-evenly`   |
+| `justify-content-stretch`  | Stretches `flex-box` content to fill the box.                    | `justify-stretch`  |
+| `align-content-start`      | Aligns `flex-box` content to the start of the box.               | `align-start`      |
+| `align-content-end`        | Aligns `flex-box` content to the end of the box.                 | `align-end`        |
+| `align-content-center`     | Aligns `flex-box` content to the center of the box.              | `align-center`     |
+| `align-content-baseline`   | Aligns `flex-box` content to the baseline of the box.            | `align-baseline`   |
+| `align-content-stretch`    | Stretches `flex-box` content to fill the box.                    | `align-stretch`    |
 
+### Content flow control
 
+| Class          | Effect                                                                      | Alternative class |
+| -------------- | --------------------------------------------------------------------------- | ----------------- |
+| `wrap`         | Causes `flex-box` content to wrap within its parent instead of overflowing. | NA                |
+| `nowrap`       | Stops `flex-box` content from wrapping within its parent.                   | NA                |
+| `wrap-reverse` | Wraps `flex-box` content in the opposite direction within its parent.       | NA                |
 
-
-.justify-content-around,
-.justify-around {
-	justify-content: space-around;
-}
-
-.justify-content-evenly,
-.justify-evenly {
-	justify-content: space-evenly;
-}
-
-.justify-content-stretch,
-.justify-stretch {
-	justify-content: stretch;
-}
-
-// Content alignment.
-.align-content-start,
-.align-start {
-	align-items: flex-start;
-}
-
-.align-content-end,
-.align-end {
-	align-items: flex-end;
-}
-
-.align-content-center,
-.align-center {
-	align-items: center;
-}
-
-.align-content-baseline,
-.align-baseline {
-	align-items: baseline;
-}
-
-.align-content-stretch,
-.align-stretch {
-	align-items: stretch;
-}
-
-// Wrapping content.
-.wrap {
-	flex-wrap: wrap;
-}
-.nowrap {
-	flex-wrap: nowrap;
-}
-.wrap-reverse {
-	flex-wrap: wrap-reverse;
-}
 
 // Self alignement.
 .align-self-start {
