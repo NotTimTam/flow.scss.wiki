@@ -5,16 +5,113 @@ Here are those classes:
 (note, most classes have shorthand/alternative names that can be utilized)
 
 # Layouts
-| class            | effect                                                      | alternative                              |
-| ---------------- | ----------------------------------------------------------- | ---------------------------------------- |
-| `flex`           | Turns an element into a flex-box.                           | NA                                       |
-| `flex-column`    | Changes the flex direction to `column`.                     | `flex column`, `column`                  |
-| `flex-row`.      | Changes the flex direction to `row`.                        | `flex row`, `row`                        |
+
+## Flex
+
+| Class            | Effect                                                      | Alternative class       |
+| ---------------- | ----------------------------------------------------------- | ----------------------- |
+| `flex`           | Turns an element into a flex-box.                           | NA                      |
+| `flex-column`    | Changes the flex direction to `column`                      | `flex column`, `column` |
+| `flex-row`       | Changes the flex direction to `row`                         | `flex row`, `row`       |
+| `flex-row`       | Changes the flex direction to `row`                         | `flex row`, `row`       |
+
+### Content justification and alignment
+
+| Class                      | Effect                                                           | Alternative class             |
+| -------------------------- | ---------------------------------------------------------------- | ----------------------------- |
+| `justify-content-start`    | Justifies `flex-box` content to the start of the box.            | `justify-start`               |
+| `justify-content-end`      | Justifies `flex-box` content to the end of the box.              | `justify-end`                 |
+| `justify-content-center`   | Justifies `flex-box` content to the center of the box.           | `justify-center`              |
+| `justify-content-baseline` | Justifies `flex-box` content to the baseline of the box.         | `justify-baseline`            |
+| `justify-content-between`  | Spaces `flex-box` content to leave maximum whitespace.           | `justify-between`             |
+| `justify-content-around`   | Spaces `flex-box` content evenly with a half-space between them. | `justify-around`              |
+
+
+
+
+.justify-content-around,
+.justify-around {
+	justify-content: space-around;
+}
+
+.justify-content-evenly,
+.justify-evenly {
+	justify-content: space-evenly;
+}
+
+.justify-content-stretch,
+.justify-stretch {
+	justify-content: stretch;
+}
+
+// Content alignment.
+.align-content-start,
+.align-start {
+	align-items: flex-start;
+}
+
+.align-content-end,
+.align-end {
+	align-items: flex-end;
+}
+
+.align-content-center,
+.align-center {
+	align-items: center;
+}
+
+.align-content-baseline,
+.align-baseline {
+	align-items: baseline;
+}
+
+.align-content-stretch,
+.align-stretch {
+	align-items: stretch;
+}
+
+// Wrapping content.
+.wrap {
+	flex-wrap: wrap;
+}
+.nowrap {
+	flex-wrap: nowrap;
+}
+.wrap-reverse {
+	flex-wrap: wrap-reverse;
+}
+
+// Self alignement.
+.align-self-start {
+	align-self: flex-start;
+}
+.align-self-end {
+	align-self: flex-end;
+}
+.align-self-center {
+	align-self: center;
+}
+.align-self-stretch {
+	align-self: stretch;
+}
+.align-self-baseline {
+	align-self: baseline;
+}
+
+// Spacial awareness.
+.grow {
+	flex-grow: 2;
+}
+.shrink {
+	flex-shrink: 2;
+}
+
 
 # Elements
 
 ## Margin, padding, and gap
-| class            | effect                                                      | alternative                              |
+
+| Class            | Effect                                                      | Alternative class                        |
 | ---------------- | ----------------------------------------------------------- | ---------------------------------------- |
 | `margin`         | Applies `1.5rem` of margin to an element.                   | NA                                       |
 | `margin-05`      | Applies `0.75rem` of margin to an element.                  | NA                                       |
