@@ -94,48 +94,17 @@ Individual `flex-box` children can align themselves differently from their sibli
 | `fill-height` | Causes an element to fill the height of its parent. | `fill-h`, `f-h`, `fh` |
 | `fill-vp-width` | Causes an element to fill the width of the viewport. | `fill-vp-w`, `fill-vw`, `f-vp-w`, `fvpw`, `fvw` |
 | `fill-vp-height` | Causes an element to fill the height of the viewport. | `fill-vp-h`, `fill-vh`, `f-vp-h`, `fvph`, `fvh` |
+| `max-width-mobile-s` | Sets an element's max width to `320px`. | `max-mobile-s` |
+| `max-width-mobile-m` | Sets an element's max width to `375px`. | `max-mobile-m` |
+| `max-width-mobile-l` | Sets an element's max width to `425px`. | `max-mobile-l`, `max-width-mobile`, `max-mobile` |
+| `max-width-tablet` | Sets an element's max width to `768px`. | `max-tablet` |
+| `max-width-laptop` | Sets an element's max width to `1024px`. | `max-laptop` |
+| `max-width-laptop-l` | Sets an element's max width to `1440px`. | `max-laptop-l` |
 
 
 ```scss
-$mobile-s: 320px;
-$mobile-m: 375px;
-$mobile-l: 425px;
-$mobile: 425px;
-$tablet: 768px;
-$laptop: 1024px;
-$laptop-l: 1440px;
 $desktop: 2560px;
 $ultra-4k: 3840px;
-
-// Maximum Widths
-.max-width-mobile-s,
-.max-mobile-s {
-	max-width: $mobile-s;
-}
-.max-width-mobile-m,
-.max-mobile-m {
-	max-width: $mobile-m;
-}
-.max-width-mobile-l,
-.max-mobile-l {
-	max-width: $mobile-l;
-}
-.max-width-mobile,
-.max-mobile {
-	max-width: $mobile;
-}
-.max-width-tablet,
-.max-tablet {
-	max-width: $tablet;
-}
-.max-width-laptop,
-.max-laptop {
-	max-width: $laptop;
-}
-.max-width-laptop-l,
-.max-laptop-l {
-	max-width: $laptop-l;
-}
 .max-width-desktop,
 .max-desktop {
 	max-width: $desktop;
