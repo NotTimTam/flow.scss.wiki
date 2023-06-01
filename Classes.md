@@ -148,71 +148,13 @@ Individual `flex-box` children can align themselves differently from their sibli
 
 | Class            | Effect                                                      | Alternative class                        |
 | ---------------- | ----------------------------------------------------------- | ---------------------------------------- |
-| `transition-property-all`         | Applies the element's transition settings to all of its properties.      | `transition-all`, `all` |
-
-
-```scss
-	
-	// Transition timing functions.
-	.ease,
-	.e {
-		transition-timing-function: ease;
-	}
-
-	.ease-in,
-	.e-i,
-	.ei {
-		transition-timing-function: ease-in;
-	}
-
-	.ease-out,
-	.e-o,
-	.eo {
-		transition-timing-function: ease-out;
-	}
-
-	.ease-in-out,
-	.e-i-o,
-	.eio {
-		transition-timing-function: ease-in-out;
-	}
-
-	.linear,
-	.l {
-		transition-timing-function: linear;
-	}
-
-	.step-start,
-	.s-s,
-	.ss {
-		transition-timing-function: step-start;
-	}
-
-	.step-end,
-	.s-e,
-	.se {
-		transition-timing-function: step-end;
-	}
-
-	.jump-start,
-	.start,
-	.j-s,
-	.js {
-		transition-timing-function: jump-start;
-	}
-
-	.jump-end,
-	.end,
-	.j-e,
-	.je {
-		transition-timing-function: jump-end;
-	}
-
-	.jump-none,
-	.none,
-	.j-n,
-	.jn {
-		transition-timing-function: jump-none;
-	}
-}
-```
+| `ease`         | Applies the `ease` timing function to a transition.      | `e` |
+| `ease-in`         | Applies the `ease-in` timing function to a transition.      | `e-i`, `ei` |
+| `ease-out`         | Applies the `ease-out` timing function to a transition.      | `e-o`, `eo` |
+| `ease-in-out`         | Applies the `ease-in-out` timing function to a transition.      | `e-i-o`, `eio` |
+| `linear`         | Applies the `linear` timing function to a transition.      | `l` |
+| `step-start`         | Applies the `step-start` timing function to a transition.      | `s-s`, `ss` |
+| `step-end`         | Applies the `step-end` timing function to a transition.      | `s-e`, `se` |
+| `jump-start`         | Applies the `jump-start` timing function to a transition.      | `start`, `j-s`, `js` |
+| `jump-end`         | Applies the `jump-end` timing function to a transition.      | `end`, `j-e`, `je` |
+| `jump-none`         | Applies the `jump-none` timing function to a transition.      | `none`, `j-n`, `jn` |
