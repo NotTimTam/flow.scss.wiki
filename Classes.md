@@ -1,4 +1,4 @@
-The primary way of using `flow.scss` is [importing](https://github.com/NotTimTam/flow.scss/wiki/Getting-Started#configure-flowscss-in-your-projects) it and accessing provided classes to apply styling to your elements.
+The primary way of using `flow.scss` is [importing](https://github.com/NotTimTam/flow.scss/wiki/Getting-Started#configure-flowscss-in-your-projects) it into your content environment and accessing provided classes to apply styling to your elements.
 
 Here are those classes:
 
@@ -146,15 +146,15 @@ Individual `flex-box` children can align themselves differently from their sibli
 
 ## Transition timing functions
 
-| Class            | Effect                                                      | Alternative class                        |
-| ---------------- | ----------------------------------------------------------- | ---------------------------------------- |
-| `ease`         | Applies the `ease` timing function to a transition.      | `e` |
-| `ease-in`         | Applies the `ease-in` timing function to a transition.      | `e-i`, `ei` |
-| `ease-out`         | Applies the `ease-out` timing function to a transition.      | `e-o`, `eo` |
-| `ease-in-out`         | Applies the `ease-in-out` timing function to a transition.      | `e-i-o`, `eio` |
-| `linear`         | Applies the `linear` timing function to a transition.      | `l` |
-| `step-start`         | Applies the `step-start` timing function to a transition.      | `s-s`, `ss` |
-| `step-end`         | Applies the `step-end` timing function to a transition.      | `s-e`, `se` |
-| `jump-start`         | Applies the `jump-start` timing function to a transition.      | `start`, `j-s`, `js` |
-| `jump-end`         | Applies the `jump-end` timing function to a transition.      | `end`, `j-e`, `je` |
-| `jump-none`         | Applies the `jump-none` timing function to a transition.      | `none`, `j-n`, `jn` |
+| Class         | Effect                                                     | Alternative class    |
+| ------------- | ---------------------------------------------------------- | -------------------- |
+| `ease`        | Applies the `ease` timing function to a transition.        | `e`                  |
+| `ease-in`     | Applies the `ease-in` timing function to a transition.     | `e-i`, `ei`          |
+| `ease-out`    | Applies the `ease-out` timing function to a transition.    | `e-o`, `eo`          |
+| `ease-in-out` | Applies the `ease-in-out` timing function to a transition. | `e-i-o`, `eio`       |
+| `linear`      | Applies the `linear` timing function to a transition.      | `l`                  |
+| `step-start`  | Applies the `step-start` timing function to a transition.  | `s-s`, `ss`          |
+| `step-end`    | Applies the `step-end` timing function to a transition.    | `s-e`, `se`          |
+| `jump-start`  | Applies the `jump-start` timing function to a transition.  | `start`, `j-s`, `js` |
+| `jump-end`    | Applies the `jump-end` timing function to a transition.    | `end`, `j-e`, `je`   |
+| `jump-none`   | Applies the `jump-none` timing function to a transition.   | `none`, `j-n`, `jn`  |
