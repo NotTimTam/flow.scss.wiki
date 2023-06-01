@@ -42,7 +42,7 @@ import styles from "flow.scss"; // As an SCSS module in a specific component.
 <YourElement className={styles["flex-row"]}/>
 ```
 
-### `react-native`
+### react-native
 ```jsx
 import styles from "flow.scss";
 
@@ -51,7 +51,7 @@ import styles from "flow.scss";
 <YourElement style={[flow["flex-column"], flow["justify-content-between"], {gap: 8}]}/>
 ```
 
-### `SCSS`
+### SCSS
 ```scss
 @use "flow.scss" as *;
 
