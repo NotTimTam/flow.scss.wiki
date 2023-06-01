@@ -35,23 +35,23 @@ Here are those classes:
 
 ### Content flow control
 
-| Class          | Effect                                                                      | Alternative class |
-| -------------- | --------------------------------------------------------------------------- | ----------------- |
-| `wrap`         | Causes `flex-box` content to wrap within its parent instead of overflowing. | NA                |
-| `nowrap`       | Stops `flex-box` content from wrapping within its parent.                   | NA                |
-| `wrap-reverse` | Wraps `flex-box` content in the opposite direction within its parent.       | NA                |
+| Class          | Effect                                                                      |
+| -------------- | --------------------------------------------------------------------------- |
+| `wrap`         | Causes `flex-box` content to wrap within its parent instead of overflowing. |
+| `nowrap`       | Stops `flex-box` content from wrapping within its parent.                   |
+| `wrap-reverse` | Wraps `flex-box` content in the opposite direction within its parent.       |
 
 ### Individual content alignment
 
 Individual `flex-box` children can align themselves differently from their siblings.
 
-| Class                 | Effect                                                               | Alternative class |
-| --------------------- | -------------------------------------------------------------------- | ----------------- |
-| `align-self-start`    | Aligns an element to the start of its parent `flex-box`.             | NA                |
-| `align-self-end`      | Aligns an element to the end of its parent `flex-box`.               | NA                |
-| `align-self-center`   | Aligns an element to the center of its parent `flex-box`.            | NA                |
-| `align-self-stretch`  | Stretches an element to fill its parent `flex-box`'s alignment axis. | NA                |
-| `align-self-baseline` | Aligns an element to the baseline of its parent `flex-box`.          | NA                |
+| Class                 | Effect                                                               |
+| --------------------- | -------------------------------------------------------------------- |
+| `align-self-start`    | Aligns an element to the start of its parent `flex-box`.             |
+| `align-self-end`      | Aligns an element to the end of its parent `flex-box`.               |
+| `align-self-center`   | Aligns an element to the center of its parent `flex-box`.            |
+| `align-self-stretch`  | Stretches an element to fill its parent `flex-box`'s alignment axis. |
+| `align-self-baseline` | Aligns an element to the baseline of its parent `flex-box`.          |
 
 
 // Spacial awareness.
