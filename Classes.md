@@ -100,20 +100,11 @@ Individual `flex-box` children can align themselves differently from their sibli
 | `max-width-tablet` | Sets an element's max width to `768px`. | `max-tablet` |
 | `max-width-laptop` | Sets an element's max width to `1024px`. | `max-laptop` |
 | `max-width-laptop-l` | Sets an element's max width to `1440px`. | `max-laptop-l` |
+| `max-width-desktop` | Sets an element's max width to `2560px`. | `max-desktop` |
+| `max-width-ultra-4k` | Sets an element's max width to `3840px`. | `max-ultra-4k` |
 
 
 ```scss
-$desktop: 2560px;
-$ultra-4k: 3840px;
-.max-width-desktop,
-.max-desktop {
-	max-width: $desktop;
-}
-.max-width-ultra-4k,
-.max-ultra-4k {
-	max-width: $ultra-4k;
-}
-
 // Minimum Widths
 .min-width-mobile-s,
 .min-mobile-s {
