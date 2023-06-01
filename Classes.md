@@ -88,6 +88,14 @@ Individual `flex-box` children can align themselves differently from their sibli
 
 # Media
 
+| Class                      | Effect                                                           | Alternative class  |
+| -------------------------- | ---------------------------------------------------------------- | ------------------ |
+| `fill-width` | Causes an element to fill the width of its parent. | `fill-w`, `f-w`, `fw` |
+| `fill-height` | Causes an element to fill the height of its parent. | `fill-h`, `f-h`, `fh` |
+| `fill-vp-width` | Causes an element to fill the width of the viewport. | `fill-vp-w`, `fill-vw`, `f-vp-w`, `fvpw`, `fvw` |
+| `fill-vp-height` | Causes an element to fill the height of the viewport. | `fill-vp-h`, `fill-vh`, `f-vp-h`, `fvph`, `fvh` |
+
+
 ```scss
 $mobile-s: 320px;
 $mobile-m: 375px;
@@ -98,37 +106,6 @@ $laptop: 1024px;
 $laptop-l: 1440px;
 $desktop: 2560px;
 $ultra-4k: 3840px;
-// Fill Parent
-.fill-width,
-.fill-w,
-.f-w,
-.fw {
-	width: 100%;
-}
-.fill-height,
-.fill-h,
-.f-h,
-.fh {
-	height: 100%;
-}
-
-// Fill Viewport
-.fill-vp-width,
-.fill-vp-w,
-.fill-vw,
-.f-vp-w,
-.fvpw,
-.fvw {
-	width: 100vw;
-}
-.fill-vp-height,
-.fill-vp-h,
-.fill-vh,
-.f-vp-h,
-.fvph,
-.fvh {
-	height: 100vh;
-}
 
 // Maximum Widths
 .max-width-mobile-s,
