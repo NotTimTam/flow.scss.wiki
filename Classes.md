@@ -4,6 +4,11 @@ Here are those classes:
 
 (note, most classes have shorthand/alternative names that can be utilized)
 
-| class | effect | alternative |
-| ----- | ------ | ----------- |
-||||
+# Layouts
+
+# Elements
+| class        | effect                                      | alternative |
+| ------------ | ------------------------------------------- | ----------- |
+| `margin`     | Applies `1.5rem` of margin to an element.   | NA          |
+| `margin-05`  | Applies `0.75rem` of margin to an element.  | NA          |
+| `margin-025` | Applies `0.375rem` of margin to an element. | NA          |
