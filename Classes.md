@@ -88,12 +88,19 @@ Individual `flex-box` children can align themselves differently from their sibli
 
 # Media
 
+## Filling the container or the viewport
+
 | Class                      | Effect                                                           | Alternative class  |
 | -------------------------- | ---------------------------------------------------------------- | ------------------ |
 | `fill-width` | Causes an element to fill the width of its parent. | `fill-w`, `f-w`, `fw` |
 | `fill-height` | Causes an element to fill the height of its parent. | `fill-h`, `f-h`, `fh` |
 | `fill-vp-width` | Causes an element to fill the width of the viewport. | `fill-vp-w`, `fill-vw`, `f-vp-w`, `fvpw`, `fvw` |
 | `fill-vp-height` | Causes an element to fill the height of the viewport. | `fill-vp-h`, `fill-vh`, `f-vp-h`, `fvph`, `fvh` |
+
+## Screen-size responsiveness
+
+| Class                      | Effect                                                           | Alternative class  |
+| -------------------------- | ---------------------------------------------------------------- | ------------------ |
 | `max-width-mobile-s` | Sets an element's max width to `320px`. | `max-mobile-s` |
 | `max-width-mobile-m` | Sets an element's max width to `375px`. | `max-mobile-m` |
 | `max-width-mobile-l` | Sets an element's max width to `425px`. | `max-mobile-l`, `max-width-mobile`, `max-mobile` |
@@ -110,49 +117,14 @@ Individual `flex-box` children can align themselves differently from their sibli
 | `min-width-laptop-l` | Sets an element's minimum width to `1440px`. | `min-laptop-l` |
 | `min-width-desktop` | Sets an element's minimum width to `2560px`. | `min-desktop` |
 | `min-width-ultra-4k` | Sets an element's minimum width to `3840px`. | `min-ultra-4k` |
-
-
-```scss
-
-
-// Default Widths
-.width-mobile-s,
-.mobile-s {
-	width: $mobile-s;
-}
-.width-mobile-m,
-.mobile-m {
-	width: $mobile-m;
-}
-.width-mobile-l,
-.mobile-l {
-	width: $mobile-l;
-}
-.width-mobile,
-.mobile {
-	width: $mobile;
-}
-.width-tablet,
-.tablet {
-	width: $tablet;
-}
-.width-laptop,
-.laptop {
-	width: $laptop;
-}
-.width-laptop-l,
-.laptop-l {
-	width: $laptop-l;
-}
-.width-desktop,
-.desktop {
-	width: $desktop;
-}
-.width-ultra-4k,
-.ultra-4k {
-	width: $ultra-4k;
-}
-```
+| `width-mobile-s` | Sets an element's width to `320px`. | `mobile-s` |
+| `width-mobile-m` | Sets an element's width to `375px`. | `mobile-m` |
+| `width-mobile-l` | Sets an element's width to `425px`. | `mobile-l`, `width-mobile`, `mobile` |
+| `width-tablet` | Sets an element's width to `768px`. | `tablet` |
+| `width-laptop` | Sets an element's width to `1024px`. | `laptop` |
+| `width-laptop-l` | Sets an element's width to `1440px`. | `laptop-l` |
+| `width-desktop` | Sets an element's width to `2560px`. | `desktop` |
+| `width-ultra-4k` | Sets an element's width to `3840px`. | `ultra-4k` |
 
 # Transitions and animations
 
