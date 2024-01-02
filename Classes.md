@@ -10,7 +10,7 @@ Here are those classes:
 
 | Class            | Effect                                                      | Alternative class       |
 | ---------------- | ----------------------------------------------------------- | ----------------------- |
-| `flex`           | Turns an element into a flex-box.                           | NA                      |
+| `flex`           | Turns an element into a flex-box.                           |                       |
 | `flex-column`    | Changes the flex direction to `column`                      | `flex column`, `column` |
 | `flex-row`       | Changes the flex direction to `row`                         | `flex row`, `row`       |
 | `flex-row`       | Changes the flex direction to `row`                         | `flex row`, `row`       |
