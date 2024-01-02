@@ -66,25 +66,25 @@ Individual `flex-box` children can align themselves differently from their sibli
 
 | Class            | Effect                                                      | Alternative class                        |
 | ---------------- | ----------------------------------------------------------- | ---------------------------------------- |
-| `margin`         | Applies `1.5rem` of margin to an element.                   | NA                                       |
-| `margin-05`      | Applies `0.75rem` of margin to an element.                  | NA                                       |
-| `margin-025`     | Applies `0.375rem` of margin to an element.                 | NA                                       |
+| `margin`         | Applies `1.5rem` of margin to an element.                   |                                        |
+| `margin-05`      | Applies `0.75rem` of margin to an element.                  |                                        |
+| `margin-025`     | Applies `0.375rem` of margin to an element.                 |                                        |
 | `margin-top`     | Applies `1.5rem` of margin to the **top** of an element.    | `margin-t`, `margin-up`, `margin-u`      |
 | `margin-right`   | Applies `1.5rem` of margin to the **right** of an element.  | `margin-r`                               |
 | `margin-bottom`  | Applies `1.5rem` of margin to the **bottom** of an element. | `margin-b`, `margin-down`, `margin-d`    |
 | `margin-left`    | Applies `1.5rem` of margin to the **left** of an element.   | `margin-l`                               |
-| `padding`        | Applies `1rem` of padding to an element.                    | NA                                       |
-| `padding-05`     | Applies `0.5rem` of padding to an element.                  | NA                                       |
-| `padding-025`    | Applies `0.25rem` of padding to an element.                 | NA                                       |
+| `padding`        | Applies `1rem` of padding to an element.                    |                                        |
+| `padding-05`     | Applies `0.5rem` of padding to an element.                  |                                       |
+| `padding-025`    | Applies `0.25rem` of padding to an element.                 |                                        |
 | `padding-top`    | Applies `1rem` of padding to the **top** of an element.     | `padding-t`, `padding-up`, `padding-u`.  |
 | `padding-right`  | Applies `1rem` of padding to the **right** of an element.   | `padding-r`                              |
 | `padding-bottom` | Applies `1rem` of padding to the **bottom** of an element.  | `padding-b`, `padding-down`, `padding-d` |
 | `padding-left`   | Applies `1rem` of padding to the **left** of an element.    | `padding-l`                              |
-| `gap`            | Applies `0.5rem` of gap to an element.                      | NA                                       |
-| `gap-05`         | Applies `0.25rem` of gap to an element.                     | NA                                       |
-| `gap-025`        | Applies `0.125rem` of gap to an element.                    | NA                                       |
-| `gap-2`          | Applies `1rem` of gap to an element.                        | NA                                       |
-| `gap-4`          | Applies `2rem` of gap to an element.                        | NA                                       |
+| `gap`            | Applies `0.5rem` of gap to an element.                      |                                       |
+| `gap-05`         | Applies `0.25rem` of gap to an element.                     |                                       |
+| `gap-025`        | Applies `0.125rem` of gap to an element.                    |                                       |
+| `gap-2`          | Applies `1rem` of gap to an element.                        |                                    |
+| `gap-4`          | Applies `2rem` of gap to an element.                        |                                       |
 
 # Media
 
