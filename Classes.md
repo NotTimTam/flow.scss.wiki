@@ -130,21 +130,6 @@ Individual `flex-box` children can align themselves differently from their sibli
 | `max-w-fill`         | Sets an element's maximum width to `100%` of its parent container.  | `max-width-fill`          |
 | `max-h-fill`         | Sets an element's maximum height to `100%` of its parent container. | `max-height-fill`         | 
 
-.max-vw {
-	max-width: 100vw;
-}
-.max-vh {
-	max-height: 100vh;
-}
-.max-w-fill,
-.max-width-fill {
-	max-width: 100%;
-}
-.max-h-fill,
-.max-height-fill {
-	max-height: 100%;
-}
-
 
 # Transitions
 
