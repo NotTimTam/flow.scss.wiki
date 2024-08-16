@@ -25,7 +25,7 @@ At some point I may make an effort to keep `CSS` alternative packages of `flow.s
 - [SASS v1.58.0](https://www.npmjs.com/package/sass) or newer
 
 ## Installation
-You can install `flow.scss` through `npm` using `npm i https://github.com/NotTimTam/flow.scss.git`
+You can install `flow.scss` through `npm` using `npm i flow.scss`
 
 ## Configure `flow.scss` in your projects
 
